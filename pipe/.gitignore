@@ -1,0 +1,32 @@
+
+# Executables
+pipe_exe
+*.out
+
+# Build directories
+build/
+cmake-build-*/
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.so
+
+# Debug files
+*.core
+core
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*~
+
+# OS files
+.DS_Store
