@@ -1,0 +1,33 @@
+
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled binaries
+unix_client
+unix_server
+*.o
+*.a
+*.so
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary Unix socket files
+*.sock
+/tmp/unix_socket
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
